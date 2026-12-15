@@ -1,4 +1,4 @@
-import loaderCss from "../loader.css";
+import loaderCss from "../loader.css?inline";
 import { getErrorString } from "../utils";
 import modalBoxHtml from "./ModalBoxHtml";
 
