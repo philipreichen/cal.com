@@ -16,7 +16,7 @@ module.exports = defineConfig((configEnv) => {
         EMBED_PUBLIC_VERCEL_URL: embedCoreEnvVars.EMBED_PUBLIC_VERCEL_URL,
         EMBED_PUBLIC_WEBAPP_URL: embedCoreEnvVars.EMBED_PUBLIC_WEBAPP_URL,
       }),
-      ...(process.argv.includes("--https") ? [basicSsl()] : []),
+      ...(configEnv.mode === "https" ? [basicSsl()] : []),
     ],
     server: {
       // Helps us to test that embed works with these headers
